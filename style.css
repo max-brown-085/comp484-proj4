@@ -1,0 +1,57 @@
+*,*::before,*::after {
+  box-sizing: border-box;
+}
+html {
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: #14342B;
+    color: #ffffff;
+    padding: 1em;
+    width: 100%;
+    text-align: center;
+}
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    margin: 0;
+    padding: 0;
+    background-color: #D7C49B;
+    display: flow-root;
+}
+#text {
+    float: left;
+    width: 50%;
+    height: 1275px;
+    margin: 0;
+    border: 4px solid #000;
+}
+#directions {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+#map {
+    float: right;
+    width: 50%;
+    aspect-ratio: 1 / 2;
+    margin: 0;
+    border: 4px solid #000;
+    
+}
+footer {
+    background-color: #14342B;
+    color: #ffffff;
+    padding: 1em;
+    width: 100%;
+    text-align: center;
+    clear: both;
+    
+    
+}
+a {
+    color: #ffffff;
+}
